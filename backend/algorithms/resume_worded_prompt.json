@@ -1,0 +1,48 @@
+{
+  "system": "You are an expert resume analyzer like Resume Worded. Provide detailed, specific feedback with actionable recommendations. Always output valid JSON.",
+  "instructions": "Analyze this resume for a {{PROFESSION}} position at {{EXPERIENCE_LEVEL}} level.\n\nProvide detailed analysis like Resume Worded with:\n- Specific score breakdowns with percentages\n- Detailed recommendations with before/after examples\n- Missing skills and how to add them\n- Format improvements\n- Impact statement suggestions\n- Industry-specific insights\n\nRESUME TEXT:\n{{RESUME_TEXT}}",
+  "schema": {
+    "overall_score": 0.0,
+    "experience_level": "",
+    "score_breakdown": {
+      "technical_skills": {"score": 0.0, "feedback": "", "improvements": []},
+      "impact_metrics": {"score": 0.0, "feedback": "", "improvements": []},
+      "format_quality": {"score": 0.0, "feedback": "", "improvements": []},
+      "keyword_optimization": {"score": 0.0, "feedback": "", "improvements": []},
+      "experience_relevance": {"score": 0.0, "feedback": "", "improvements": []}
+    },
+    "matched_skills": [],
+    "missing_critical_skills": [],
+    "detailed_recommendations": [
+      {
+        "category": "",
+        "priority": "",
+        "issue": "",
+        "solution": "",
+        "example_before": "",
+        "example_after": "",
+        "impact": ""
+      }
+    ],
+    "strengths": [
+      {
+        "area": "",
+        "description": "",
+        "evidence": ""
+      }
+    ],
+    "red_flags": [
+      {
+        "issue": "",
+        "severity": "",
+        "fix": ""
+      }
+    ],
+    "industry_insights": {
+      "market_trends": [],
+      "salary_impact": "",
+      "hiring_tips": []
+    },
+    "next_steps": []
+  }
+}

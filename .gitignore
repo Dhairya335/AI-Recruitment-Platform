@@ -1,0 +1,30 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Node.js
+node_modules/
+.next/
+npm-debug.log*
+
+# Python
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+*.png
+*.md
+
+project-requirements.json
+project-requirements.txt
